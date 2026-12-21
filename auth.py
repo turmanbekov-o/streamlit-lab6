@@ -38,13 +38,13 @@ def require_auth(show_logout: bool = False) -> bool:
         if show_logout:
             with st.sidebar:
                 st.divider()
-                st.caption("🔐 Вход выполнен")
+                st.caption("🔐 Вход выполнен676767")
                 st.button("Выйти", on_click=logout, use_container_width=True, key="auth_logout_btn")
         return True
 
     expected_password, from_secrets = _get_configured_password()
 
-    st.title("🔐 Вход в персональный дашборд")
+    st.title("🔐 Вход в персональный дашборд676767")
     if not from_secrets:
         st.info(
             "Файл `.streamlit/secrets.toml` с ключом `APP_PASSWORD` не найден — "
